@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`81a6f14`](https://github.com/stdlib-js/stdlib/commit/81a6f14a01ae6234c1b08273c6a5864513b7eacb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/logpdf` [(#17339)](https://github.com/stdlib-js/stdlib/pull/17339) _(by Razeen Shaheed)_
 -   [`a303009`](https://github.com/stdlib-js/stdlib/commit/a303009af3f7e31f3436bd70c686cc50918fac48) - **test:** migrate `stats/base/dists/pareto-type1/logpdf` to ULP-based assertions [(#14842)](https://github.com/stdlib-js/stdlib/pull/14842) _(by Philipp Burckhardt)_
 -   [`3badc70`](https://github.com/stdlib-js/stdlib/commit/3badc707161e55feca4501c7d031171a7813eb39) - **bench:** refactor to use string interpolation in `stats/base/dists/pareto-type1` [(#10467)](https://github.com/stdlib-js/stdlib/pull/10467) _(by Vishal Gaikwad)_
 
@@ -25,9 +26,10 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
